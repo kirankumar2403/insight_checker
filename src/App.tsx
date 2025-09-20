@@ -12,7 +12,7 @@ import CrossPlatformTracker from "./pages/CrossPlatformTracker";
 import Analytics from "./pages/Analytics";
 import Education from "./pages/Education";
 import NotFound from "./pages/NotFound";
-import Community from "./pages/community";
+import Community from "./pages/Community";
 import Settings from "./pages/Settings";
 
 const queryClient = new QueryClient();
